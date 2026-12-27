@@ -1,0 +1,186 @@
+{
+  "B1": {
+    "key": "inc",
+    "lo": 40,
+    "hi": 58,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 38,
+    "first": "Refraction 25.1°  ·  650 nmAB · i 40.0° · n = 1.51452   ·   Exit 60.0°   ·   Deviation 40.0°",
+    "last": "Refraction 34.1°  ·  650 nmAB · i 58.0° · n = 1.51452   ·   Exit 41.5°   ·   Deviation -39.5°"
+  },
+  "B2": {
+    "key": "inc",
+    "lo": 41,
+    "hi": 59,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 37,
+    "first": "Violet bends more than red  ·  550 nmAB · i 41.0° · n = 1.62366   ·   Exit 73.4°   ·   Deviation 54.4°",
+    "last": "Violet bends more than red  ·  550 nmAB · i 59.0° · n = 1.62366   ·   Exit 50.0°   ·   Deviation 49.0°"
+  },
+  "B3": {
+    "key": "twist",
+    "lo": 18,
+    "hi": 0,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 37,
+    "first": "Colours spread by 0.77°Spread 0.7680° · centre Δxy 0.1891 · weakest band 0.0%",
+    "last": "Directions aligned · near-white overlapSpread 0.0000° · centre Δxy 0.0008 · weakest band 79.2%"
+  },
+  "B4": {
+    "key": "sun",
+    "lo": 0,
+    "hi": 52,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 44,
+    "first": "Primary · red outside · crown 41.8°Radius 41.83° · Drop x 0 m · height 1343 m",
+    "last": "No bow in visible rainRadius 41.83° · Below horizon"
+  },
+  "B5": {
+    "key": "impact",
+    "lo": 0.84,
+    "hi": 0.98,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 120,
+    "first": "Ray misses by 8.93°550 nm · ray 60.26° · power 0.39%",
+    "last": "Ray misses by 2.25°550 nm · ray 53.58° · power 4.12%"
+  },
+  "B6": {
+    "key": "concentration",
+    "lo": 0,
+    "hi": 100,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 101,
+    "first": "Side signal 0.2% relative90° · 20 cm · τ 0.005 · direct 99.5%",
+    "last": "Side signal 28.5% relative90° · 20 cm · τ 0.523 · direct 59.3%"
+  },
+  "C1": {
+    "key": "clock",
+    "lo": -450,
+    "hi": 350,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 120,
+    "first": "Below horizon · 136 s earlierCentre -128.5′ · apparent -94.5′ · air 05:56:40 / off 05:58:56",
+    "last": "Rim visible · 136 s earlierCentre 71.5′ · apparent 93.1′ · air 05:56:40 / off 05:58:56",
+    "sampleCounts": [
+      73,
+      67,
+      56
+    ]
+  },
+  "C2": {
+    "key": "clock",
+    "lo": -350,
+    "hi": 450,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 120,
+    "first": "Rim visible · 136 s laterCentre 71.5′ · apparent 93.1′ · air 18:03:20 / off 18:01:04",
+    "last": "Below horizon · 136 s laterCentre -128.5′ · apparent -94.5′ · air 18:03:20 / off 18:01:04",
+    "sampleCounts": [
+      78,
+      61,
+      32
+    ]
+  },
+  "C3": {
+    "key": "heat",
+    "lo": 0,
+    "hi": 54,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 16,
+    "first": "Ray meets the roadEye 1.5 m · -5.0 mrad · 300 m traced",
+    "last": "Sky ray turns above the roadEye 1.5 m · -5.0 mrad · 1100 m traced"
+  },
+  "C4": {
+    "key": "jump",
+    "lo": 0,
+    "hi": 16,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 23,
+    "first": "One resolved path12 m mark · 0.12 mrad",
+    "last": "Superior mirage · 3 paths12 m mark · 0.13 / 1.14 / 5.19 mrad"
+  },
+  "C5": {
+    "key": "strength",
+    "lo": 0,
+    "hi": 100,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 101,
+    "first": "Steady intensityStar σ/mean 0.00% · fixed position · seed 7",
+    "last": "Star brightness variesStar σ/mean 8.84% · fixed position · seed 7"
+  },
+  "C6": {
+    "key": "size",
+    "lo": 0,
+    "hi": 60,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 55,
+    "first": "Similar variabilityStar σ/mean 7.25% · planet 7.25% · matched means",
+    "last": "Planet steadierStar σ/mean 7.25% · planet 0.45% · matched means"
+  },
+  "C7": {
+    "key": "sun",
+    "lo": 60,
+    "hi": -8,
+    "result": [
+      5,
+      1280,
+      640
+    ],
+    "distinct": 107,
+    "first": "Air path 1.2 × vertical450 nm received 77.29% · 650 nm 94.3% · enlarged disc",
+    "last": "Sun below horizon450 nm received 0.00% · 650 nm 0.0% · enlarged disc",
+    "sampleCounts": [
+      101,
+      78,
+      111
+    ]
+  }
+}

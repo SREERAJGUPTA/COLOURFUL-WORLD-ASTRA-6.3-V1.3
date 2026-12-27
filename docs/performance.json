@@ -1,0 +1,104 @@
+{
+  "cpu": "Intel(R) Core(TM) i5-8300H CPU @ 2.30GHz",
+  "logical": 8,
+  "system": "Windows 11 Home Single Language",
+  "browser": "159.0.8154.113",
+  "viewport": [
+    1366,
+    768
+  ],
+  "mode": "headless Chrome, adaptive 940px WebGL while moving, native overlay, callback timing only",
+  "runs": [
+    {
+      "name": "B2",
+      "trial": 1,
+      "callbackFPS": 59.75,
+      "updatedFrames": 1793,
+      "median": 16.6,
+      "p95": 16.8,
+      "p99": 17,
+      "stalls50": 1
+    },
+    {
+      "name": "B2",
+      "trial": 2,
+      "callbackFPS": 59.99,
+      "updatedFrames": 1800,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "stalls50": 0
+    },
+    {
+      "name": "B2",
+      "trial": 3,
+      "callbackFPS": 59.69,
+      "updatedFrames": 1791,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "stalls50": 1
+    },
+    {
+      "name": "B4",
+      "trial": 1,
+      "callbackFPS": 59.82,
+      "updatedFrames": 1520,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "stalls50": 1
+    },
+    {
+      "name": "B4",
+      "trial": 2,
+      "callbackFPS": 59.85,
+      "updatedFrames": 1520,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "stalls50": 0
+    },
+    {
+      "name": "B4",
+      "trial": 3,
+      "callbackFPS": 59.82,
+      "updatedFrames": 1515,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "stalls50": 2
+    },
+    {
+      "name": "C3",
+      "trial": 1,
+      "callbackFPS": 59.99,
+      "updatedFrames": 1800,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "stalls50": 1
+    },
+    {
+      "name": "C3",
+      "trial": 2,
+      "callbackFPS": 59.79,
+      "updatedFrames": 1794,
+      "median": 16.6,
+      "p95": 16.9,
+      "p99": 17.1,
+      "stalls50": 1
+    },
+    {
+      "name": "C3",
+      "trial": 3,
+      "callbackFPS": 59.82,
+      "updatedFrames": 1795,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "stalls50": 1
+    }
+  ],
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00003E9B) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

@@ -1,0 +1,52 @@
+{
+  "entry": "./assets/index-D_Pw2beQ.js",
+  "releaseBytes": 54981385,
+  "releaseHash": "2be19f3bcd6af80e3a03b91e767d70cfa2f10d81dccfa85a5c54d603b136d3a0",
+  "originals": 25,
+  "generatedImages": 8,
+  "quizzes": 13,
+  "controls": 144,
+  "touchLayouts": 273,
+  "additionalBenchLayouts": 63,
+  "gestures": 19,
+  "zoomChecks": 39,
+  "comparisonPairs": 52,
+  "offlineViewerChecks": 78,
+  "packagedFilmFrames": 1872,
+  "recordings": {
+    "B1": 38,
+    "B2": 37,
+    "B3": 37,
+    "B4": 44,
+    "B5": 120,
+    "B6": 101,
+    "C1": 120,
+    "C2": 120,
+    "C3": 16,
+    "C4": 23,
+    "C5": 101,
+    "C6": 55,
+    "C7": 107
+  },
+  "meanScreenshotDifference": {
+    "B1.jpg": 0,
+    "B2-change.jpg": 0.0000162,
+    "B2.jpg": 0,
+    "B3-change.jpg": 0.0470269,
+    "B3.jpg": 0.0029861,
+    "B4-trace.jpg": 0,
+    "B5-trace.jpg": 0,
+    "B6.jpg": 0
+  },
+  "localDocuments": [
+    "README.md",
+    "RELEASE.md",
+    "SCIENTIFIC_REFERENCES.md",
+    "ACCEPTANCE_MATRIX.md",
+    "ASSET_MANIFEST.md",
+    "PERFORMANCE_REPORT.md",
+    "RESUME.md",
+    "DESIGN_DECISIONS.md",
+    "docs/imagen.md"
+  ]
+}

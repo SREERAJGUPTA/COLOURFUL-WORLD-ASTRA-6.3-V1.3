@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumina Atelier · Release review</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.45 system-ui;color:#272232;background:#fcfaf6;--plum:#783a55}
+body{max-width:1220px;margin:auto;padding:24px}
+header,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+button,select,a{font:inherit;font-weight:530;color:var(--plum);text-decoration:none}
+button,select{padding:8px 13px;border-radius:20px;border:1px solid #dacbd1;background:#fff;max-width:100%}
+button{cursor:pointer}
+button[aria-pressed=true]{background:var(--plum);color:#fff}
+.title,h1{font:500 1.6rem Georgia,serif;letter-spacing:-.03em;margin:0}
+small{text-transform:uppercase;letter-spacing:.13em;color:var(--plum);font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:5px}
+header{padding-bottom:16px;border-bottom:1px solid #e6dce0}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,27%);align-items:start;gap:24px}
+section{padding-block:17px}
+figure{margin:14px 0 6px;position:relative;overflow:hidden;background:white;box-shadow:0 3px 18px #5423430d;border-radius:17px;border:1px solid #dacbd1;--split:50%;touch-action:pan-y;cursor:ew-resize}
+img{display:block;width:100%}
+#new{position:absolute;inset:0;clip-path:inset(0 0 0 var(--split))}
+figure:after{content:"";position:absolute;left:var(--split);height:100%;top:0;border-left:2px solid #883359}
+input{accent-color:var(--plum);width:100%;margin:6px 0}
+p{font-size:.98rem;color:#474451}
+aside{padding-top:20px}
+aside p{margin-top:5px}
+aside strong{font-size:1.36rem;color:#166266;display:block}
+footer{margin-top:14px;border-top:1px solid #eadfe1;padding:14px 0;display:flex;gap:20px;flex-wrap:wrap}
+#frame.phone{max-width:310px;margin-inline:auto}
+@media(max-width:920px){main{display:block}body{padding:12px}aside{padding:0}nav button{font-size:.85rem;padding:8px 10px}header{gap:8px}}
+</style></head>
+<body>
+<header><div class="title">Lumina Atelier &ensp;·&ensp; Release review</div>
+<select id="choose" aria-label="Experiment"></select><a href="http://127.0.0.1:4173/" id="live">Open live experiment ↗</a></header>
+<main>
+<section>
+<nav aria-label="Capture">
+<button data-view="">Experience</button><button data-view="-trace">Trace</button><button data-view="-change">After a change</button><button data-view="-compare">Compare</button><button data-view="-390">Phone</button>
+</nav>
+<div id="frame">
+<figure><img id="old" draggable="false" alt="Original classroom view"><img id="new" draggable="false" alt="Enhanced classroom view"></figure>
+<input type="range" id="split" aria-label="Reveal original on the left" value="45">
+<div class="row"><button data-at="100">Original</button><button data-at="50">Split</button><button data-at="0">V2</button></div></div>
+</section>
+<aside><small id="room"></small><h1></h1>
+<p id="change"></p>
+<small>Scientific check</small><p id="test"></p>
+<small>30-second motion trial</small><strong id="rate"></strong><p id="motion"></p>
+<nav><button id="prev">← Previous</button><button id="next">Next →</button></nav>
+</aside>
+</main>
+<footer><a id="before">Original capture</a><a id="after">Enhanced capture</a><a href="../DESIGN_DECISIONS.md">Design journal</a><a href="../PERFORMANCE_REPORT.md">Performance report</a></footer>
+<script>
+const data=[{"id":"B1","change":"Rotate the first prism and vary the viewing angle. The trace remains in the principal plane.","test":"Normal entry and a 41° apex give a 79.8° exit for ideal n = 1.5.","work":"Moving probe in Trace","title":"Prism refraction","seconds":30,"draws":1796,"drawFPS":59.87,"medianMs":16.66,"p95Ms":17.1,"p99Ms":17.45,"stalls50":2,"callback":59.92},{"id":"B2","change":"Turned collimator, camera adjustment and a larger selectable spectrum strip.","test":"Seven sample mode, narrowband and the d-line indices were checked. White F2HT gives a 3.83° spread at the fixture.","work":"Continuous incidence drag","title":"Dispersion of white light","seconds":30,"draws":1799,"drawFPS":59.97,"medianMs":16.66,"p95Ms":17.45,"p99Ms":18.47,"stalls50":2,"callback":59.99},{"id":"B3","change":"Slide, reverse or rotate the second prism. Restore the guided geometry with Align prisms.","test":"The aligned central patch is near white at Δxy 0.000826. Removing blue prevents that result.","work":"Continuous second-prism drag","title":"Recombination","seconds":30,"draws":1793,"drawFPS":59.77,"medianMs":16.65,"p95Ms":17.89,"p99Ms":19.34,"stalls50":1,"callback":59.82},{"id":"B4","change":"Move from a sea-level or aircraft observation to a refracting sphere with six ray displays.","test":"The 550 nm crown falls from 41.8° to 1.8° over the first 40° of Sun elevation. At 50° the primary disappears at sea level.","work":"Repeated zoom into the droplet","title":"Primary rainbow","seconds":30,"draws":1797,"drawFPS":59.9,"medianMs":16.65,"p95Ms":16.83,"p99Ms":17.02,"stalls50":1,"callback":59.89},{"id":"B5","change":"Isolate either bow and compare the two stationary rays side by side.","test":"At 550 nm the two powers are 4.56% and 1.94%. The colour order reverses.","work":"Moving ray in the second-order drop","title":"Double rainbow","seconds":30,"draws":1795,"drawFPS":59.83,"medianMs":16.65,"p95Ms":16.86,"p99Ms":17.05,"stalls50":2,"callback":59.85},{"id":"B6","change":"Place six media on the optical table, then take the experiment to a forest clearing.","test":"Clear and loaded cells give 0.22% and 23.81% relative side signal at 495 nm.","work":"Suspended particle motion","title":"Tyndall effect","seconds":30,"draws":1799,"drawFPS":59.97,"medianMs":16.65,"p95Ms":16.86,"p99Ms":17.12,"stalls50":0,"callback":59.95},{"id":"C1","change":"A dawn panorama, local clock, horizon lens, layer inspection and mirrored sunset view.","test":"At the equator, refraction advances contact by 136 seconds. The no-air and refracted upper limbs straddle zero.","work":"Rising limb and water","title":"Advance sunrise","seconds":30,"draws":1799,"drawFPS":59.97,"medianMs":16.65,"p95Ms":16.84,"p99Ms":17.09,"stalls50":1,"callback":59.99},{"id":"C2","change":"A dusk panorama, one-second steps and an illustrative eastward near-full Moon.","test":"The default solar limb was measured within 0.525 pixel of its computed position.","work":"Descending limb and reflections","title":"Delayed sunset","seconds":30,"draws":1798,"drawFPS":59.93,"medianMs":16.66,"p95Ms":16.99,"p99Ms":17.21,"stalls50":2,"callback":59.95},{"id":"C3","change":"Switch between highway and desert. A wipe shows the unheated camera beside the turning rays.","test":"At −5 mrad an unheated road is reached at 300 m. The heated preset turns the ray upward.","work":"Surface-temperature drag","title":"Inferior mirage","seconds":30,"draws":1797,"drawFPS":59.9,"medianMs":16.65,"p95Ms":17.09,"p99Ms":17.24,"stalls50":1,"callback":59.92},{"id":"C4","change":"Animated sea, sampled hull, inversion depth and optional geometric outline.","test":"A neutral profile and a looming profile each give one image of the 12 m mark. The inversion gives three.","work":"Ship and moving sea","title":"Looming & superior mirages","seconds":30,"draws":1799,"drawFPS":59.97,"medianMs":16.65,"p95Ms":17.05,"p99Ms":17.31,"stalls50":1,"callback":59.99},{"id":"C5","change":"Follow a point source, freeze it, remove the atmosphere or change pupil diameter.","test":"The default six-second fluctuation is 7.25%. Vacuum restores steady brightness.","work":"Point flux and scrolling plot","title":"Stellar twinkling","seconds":30,"draws":1799,"drawFPS":59.97,"medianMs":16.65,"p95Ms":17.01,"p99Ms":17.2,"stalls50":1,"callback":59.95},{"id":"C6","change":"Read the matched plots and inspect the 64 equal-area regions of the disc.","test":"The 36″ disc gives 1.02% relative fluctuation. Its independent sample mean matches the model to 1.8 × 10⁻¹⁵.","work":"Simultaneous point and disc plots","title":"Stars versus planets","seconds":30,"draws":1794,"drawFPS":59.8,"medianMs":16.65,"p95Ms":16.81,"p99Ms":16.99,"stalls50":1,"callback":59.82},{"id":"C7","change":"Scrub the whole day, inspect a local scattering height, then switch to red sky and airless views.","test":"The clean-air optical-depth ratio for 450 and 650 nm is 4.353. Limb visibility is accounted for separately.","work":"Day arc, spectra and ocean","title":"Atmospheric scattering","seconds":30,"draws":1799,"drawFPS":59.97,"medianMs":16.66,"p95Ms":17,"p99Ms":17.23,"stalls50":1,"callback":59.99}]
+const q=s=>document.querySelector(s)
+let current=Number.isInteger(+location.hash.slice(1))&&data[+location.hash.slice(1)]?+location.hash.slice(1):0,view=''
+data.forEach((r,i)=>q('select').add(new Option(r.id+' · '+r.title,String(i))))
+function show(){
+ const r=data[current]
+ q('select').value=current
+ q('#room').textContent=r.id+' · Wing '+r.id[0]
+ q('h1').textContent=r.title
+ q('#change').textContent=r.change
+ q('#test').textContent=r.test
+ q('#rate').textContent=r.drawFPS?r.drawFPS.toFixed(2)+' draws/s':'Measuring'
+ q('#motion').textContent=r.work+(r.drawFPS?' · 95th percentile '+r.p95Ms+' ms. Gaps over 50 ms totaled '+r.stalls50+'.':'')
+ q('#live').hash=r.id
+ q('#old').src=q('#before').href='baseline/screens/'+r.id+view+'.jpg'
+ q('#new').src=q('#after').href='screens/'+r.id+view+'.jpg'
+ q('#frame').classList.toggle('phone',view==='-390')
+ document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)))
+}
+const slider=q('#split'),figure=q('figure')
+function set(x){slider.value=x;figure.style.setProperty('--split',slider.value+'%')}
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{view=b.dataset.view;show()})
+document.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>set(b.dataset.at))
+q('select').onchange=e=>{current=+e.target.value;show()}
+q('#prev').onclick=()=>{current=(current+data.length-1)%data.length;show()}
+q('#next').onclick=()=>{current=(current+1)%data.length;show()}
+slider.oninput=()=>set(slider.value)
+const place=e=>{const r=figure.getBoundingClientRect();set((e.clientX-r.left)*100/r.width)}
+figure.onpointerdown=e=>{figure.setPointerCapture(e.pointerId);place(e)}
+figure.onpointermove=e=>{if(figure.hasPointerCapture(e.pointerId))place(e)}
+set(45);show()
+</script></body></html>

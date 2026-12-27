@@ -1,0 +1,153 @@
+{
+  "root": "tmp/archive-gOzYZx",
+  "browser": "159.0.8154.113",
+  "errors": [],
+  "cases": {
+    "B1": {
+      "before": "Refraction 30.4° · 650 nm · AB · i 50.0° · n = 1.51452 · Exit 48.5° · Deviation 38.5°",
+      "action": "normal",
+      "expected": "0.0°",
+      "after": "Refraction 0.0° · 650 nm · AB · i 0.0° · n = 1.50000 · Exit 79.8° · Deviation 38.8°",
+      "recovery": true,
+      "ok": true
+    },
+    "B2": {
+      "before": "Violet bends more than red · 550 nm · AB · i 56.0° · n = 1.62366 · Exit 52.6° · Deviation 48.6°",
+      "action": "mode",
+      "expected": "One wavelength",
+      "after": "One wavelength · 550 nm · AB · i 56.0° · n = 1.62366 · Exit 52.6° · Deviation 48.6°",
+      "recovery": true,
+      "ok": true
+    },
+    "B3": {
+      "before": "Colours spread by 0.49° · Spread 0.4940° · centre Δxy 0.0643 · weakest band 0.0%",
+      "action": "align",
+      "expected": "Directions aligned",
+      "after": "Directions aligned · near-white overlap · Spread 0.0000° · centre Δxy 0.0008 · weakest band 79.2%",
+      "recovery": true,
+      "ok": true
+    },
+    "B4": {
+      "before": "Primary · red outside · crown 31.8° · Radius 41.83° · Drop x 0 m · height 931 m",
+      "action": "sun",
+      "expected": "No bow",
+      "after": "No bow in visible rain · Radius 41.83° · Below horizon",
+      "recovery": true,
+      "ok": true
+    },
+    "B5": {
+      "before": "Secondary · red inside · crown 37.3° · Radius 51.33° · Drop x 0 m · height 1144 m",
+      "action": "mask",
+      "expected": "No bow",
+      "after": "No bow in visible rain · Radius 51.33° · No rain on this sightline",
+      "recovery": true,
+      "ok": true
+    },
+    "B6": {
+      "before": "Side signal 23.8% relative · 90° · 20 cm · τ 0.409 · direct 66.4%",
+      "action": "clear",
+      "expected": "0.2%",
+      "after": "Side signal 0.2% relative · 90° · 20 cm · τ 0.005 · direct 99.5%",
+      "recovery": true,
+      "ok": true
+    },
+    "C1": {
+      "before": "Below horizon · 136 s earlier · Centre -53.0′ · apparent -19.0′ · air 05:56:40 / off 05:58:56",
+      "action": "contact",
+      "expected": "-50",
+      "after": "Rim visible · 136 s earlier · Centre -50.0′ · apparent -16.0′ · air 05:56:40 / off 05:58:56",
+      "recovery": true,
+      "ok": true
+    },
+    "C2": {
+      "before": "Rim visible · 136 s later · Centre -28.0′ · apparent 6.0′ · air 18:03:20 / off 18:01:04",
+      "action": "contact",
+      "expected": "-50",
+      "after": "Rim visible · 136 s later · Centre -50.0′ · apparent -16.0′ · air 18:03:20 / off 18:01:04",
+      "recovery": true,
+      "ok": true
+    },
+    "C3": {
+      "before": "Sky ray turns above the road · Eye 1.5 m · -5.0 mrad · 1100 m traced",
+      "action": "straight",
+      "expected": "meets the road",
+      "after": "Ray meets the road · Eye 1.5 m · -5.0 mrad · 300 m traced",
+      "recovery": true,
+      "ok": true
+    },
+    "C4": {
+      "before": "Looming · upright · 12 m mark · 0.62 mrad",
+      "action": "invert",
+      "expected": "3 paths",
+      "after": "Superior mirage · 3 paths · 12 m mark · 0.13 / 1.26 / 4.34 mrad",
+      "recovery": true,
+      "ok": true
+    },
+    "C5": {
+      "before": "Star brightness varies · Star σ/mean 7.25% · fixed position · seed 7",
+      "action": "strength",
+      "expected": "Steady",
+      "after": "Steady intensity · Star σ/mean 0.00% · fixed position · seed 7",
+      "recovery": true,
+      "ok": true
+    },
+    "C6": {
+      "before": "Planet steadier · Star σ/mean 7.25% · planet 1.02% · matched means",
+      "action": "size",
+      "expected": "Similar",
+      "after": "Similar variability · Star σ/mean 7.25% · planet 7.25% · matched means",
+      "recovery": true,
+      "ok": true
+    },
+    "C7": {
+      "before": "Air path 1.6 × vertical · 450 nm received 69.62% · 650 nm 92.0% · enlarged disc",
+      "action": "dusk",
+      "expected": "39.0",
+      "after": "Air path 39.0 × vertical · 450 nm received 0.01% · 650 nm 6.8% · enlarged disc",
+      "recovery": true,
+      "ok": true
+    }
+  },
+  "reflow": [],
+  "checks": {
+    "ideal": true,
+    "block": true,
+    "pickDrop": true,
+    "primaryReturn": true,
+    "maskPreserved": true,
+    "endOfBow": true,
+    "hiddenDrop": true,
+    "removed": true,
+    "solarProjection": {
+      "observed": 202,
+      "expected": 201.76
+    },
+    "viewInvariant": true,
+    "fonts": [
+      [
+        "Inter",
+        "loaded"
+      ],
+      [
+        "Lora",
+        "loaded"
+      ]
+    ],
+    "dragCancel": true,
+    "keyboard": true,
+    "carry": true,
+    "back": true,
+    "focus": true,
+    "fullscreen": true,
+    "idle": true,
+    "memoryBefore": 33293047,
+    "memoryAfter": 67366765,
+    "failure": "Primary · red outside · crown 31.8° · Radius 41.83° · Drop x 0 m · height 931 m",
+    "retry": true,
+    "contextRestored": true,
+    "fallback": true,
+    "expectedFallbackLog": [],
+    "reduced": true,
+    "zoomEquivalentCSSOverflow": 0
+  }
+}

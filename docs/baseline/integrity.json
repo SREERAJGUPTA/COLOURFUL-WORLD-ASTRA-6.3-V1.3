@@ -1,0 +1,28 @@
+{
+  "sha256": "d393978abce321645f3b788bc416135bf04432ef678eb371b1a5e6df6863a0cf",
+  "bytes": 2024427,
+  "unchangedOriginals": 25,
+  "files": [
+    "atelier.webp",
+    "coast.webp",
+    "index.html",
+    "licenses.txt",
+    "night.webp",
+    "road.webp",
+    "sea.webp",
+    "study-1.webp",
+    "study-17.webp",
+    "study-2.webp",
+    "study-21.webp",
+    "study-24.webp",
+    "study-25.webp",
+    "study-8.webp",
+    "vessel.webp",
+    "assets/index-EScEDYJ7.js",
+    "assets/index-YcnFY0Kr.css",
+    "assets/inter-latin-wght-normal-B-_oQOMI.woff2",
+    "assets/lora-latin-wght-normal-BiLcIKcI.woff2"
+  ],
+  "extracted": "tmp/archive-q3rP6p",
+  "served": true
+}

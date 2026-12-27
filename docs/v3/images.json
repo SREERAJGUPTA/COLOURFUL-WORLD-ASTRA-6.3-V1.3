@@ -1,0 +1,66 @@
+{
+  "optics": {
+    "source": "assets/generated/optics.png",
+    "derivative": "public/optics.webp",
+    "width": 1942,
+    "height": 809,
+    "size": 182888,
+    "prompt": "Wide 2.4:1 panoramic professional PHOTOGRAPH for compositing a premium optical lab instrument product shot. Close view over an EMPTY dark blue graphite satin optical bench table in a Japanese research studio, camera tilted down around 28 degrees. This is an empty environment plate. Seamless very refined pearl charcoal satin surface extending across the entire width and lower 78 percent of the frame, subtle brushed texture, with extremely fine sparse recessed threaded instrument-mounting holes in accurate perspective. Along the upper 20 percent we see the strongly out-of-focus background of a sunlit optics atelier through the lens, luminous tall fluted windows far left and distant charcoal equipment shelves, a soft delicately pink cherry blossom sprig silhouetted at the far upper right. Cinematic cool teal blue and warm champagne reflections just on the table edges. Quiet luxury, elegant, sharp, rich subtle details. Broad central rectangle dark and completely empty to take an instrument later. Nothing on the bench. No apparatus, no prism, no pot, no rainbow or spectrum or lights on table, no rays or beams of light, no writing. This is a horizontal wide landscape background plate."
+  },
+  "summit": {
+    "source": "assets/generated/summit.png",
+    "derivative": "public/summit.webp",
+    "width": 1938,
+    "height": 811,
+    "size": 114286,
+    "prompt": "Ultra wide 2.4:1 photographic immersive panorama facing the Andes from a high mountain astronomy observatory after twilight. Upper 73% is empty velvet deep indigo to cobalt blue night sky with a subtle band of muted pink and amber horizon airglow, clear, no stars, no sun or moon, no aurora, no graphics. Low layered ridges, faint snowy peaks, a sea of low clouds in the valleys. Lower far left corner only, a beautiful small ivory astronomical telescope dome with its open slit silhouetted against the horizon and a dim red safety light on the balcony. Dark textured high desert rocks along bottom and a few distant village lights. Realistic clean detailed moonlit landscape photography, atmospheric depth, long lens, understated, professional, strikingly beautiful. No words."
+  },
+  "shower": {
+    "source": "assets/generated/shower.png",
+    "derivative": "public/shower.webp",
+    "width": 1942,
+    "height": 809,
+    "size": 207176,
+    "prompt": "Cinematic panoramic photograph 2.4:1 wide angle view looking out to sea on a striking day after a passing squall on the coast of Japan, beautiful and immersive. The horizon is 70 percent down the frame. Above the ocean a magnificent open steel blue-grey dark rain cloud sky, soft misty veil of distant rain, bright side-lit cloud banks at far edges. Bottom 30 percent: glowing teal ocean, thin white surf lines rolling toward the camera, distant small rocky islets and one small white lighthouse on a green sunlit cliff on the far right edge. Sparkling white sunlit seafoam near bottom left corner. Foreground lit from BEHIND the photographer. Natural rich contrast and atmosphere, extremely detailed. Empty space and dark soft clouds in the central and upper sky. No rainbow, no colourful arcs, no sun disc, no lens flare, no people, no captions, no letters."
+  },
+  "library": {
+    "source": "assets/generated/library.png",
+    "derivative": "public/library.webp",
+    "width": 1942,
+    "height": 809,
+    "size": 134190,
+    "prompt": "Immersive realistic cinematic ultrawide 2.4 to 1 architectural photograph in an empty elegant Japanese science reading room, dark and moody, black walnut wall panels, book shelves on right, parquet floor, dim silhouette of an empty table and chairs on far right. At far left x=15 percent y=30 percent is a single narrow and very bright open tall vertical window with luminous frosted glass letting in white sunlight. Dark empty space through centre of frame. NO visible shafts of light or dust, no lens flare, no smoke. Texture and depth, dramatic exposure, museum quality, clean plate. No people, no legible text."
+  },
+  "motor": {
+    "source": "assets/generated/motor.png",
+    "derivative": "public/motor.webp",
+    "width": 1942,
+    "height": 809,
+    "size": 365796,
+    "prompt": "Photorealistic wide horizontal cinematic still 2.4:1. A dark forested country road at blue hour. An older elegant graphite coloured compact car parked in profile on the LEFT third looking toward the RIGHT, slight three quarter angle so we see both headlamp lenses at x=30 percent. Its HEADLIGHTS ARE OFF, all its lights are switched off, no visible light shafts. Camera at road level from the side. Completely empty dark asphalt extends in front of the car across the bottom third to the right edge. Beautiful deep twilight mist among pine trees in the background. Silvery night light on hood and roof. Dark and evocative exposure, details crisp. No text, no people, no headlights turned on, no logos, no streetlights."
+  },
+  "gyre": {
+    "source": "assets/generated/gyre.png",
+    "derivative": "public/gyre.webp",
+    "width": 1774,
+    "height": 887,
+    "size": 608938,
+    "prompt": "Production texture map, 2:1 equirectangular seamless albedo texture filling entire image. Ultra realistic high altitude satellite view straight down onto the deep rich sapphire to turquoise ocean of a water world, thin white streamers and swirls of marine clouds and broad weather fronts that cover 40% of the water, a few small scattered lush green Pacific tropical islands with realistic turquoise shallows. Rich high-frequency detail. Perpendicular to the sea surface. Texture extends to every edge. No curvature, no horizon, no sun, no vignette, no highlights, no atmosphere or space around it, no text, no markings, no borders. Will be mapped over a 3D sphere."
+  },
+  "belts": {
+    "source": "assets/generated/belts.png",
+    "derivative": "public/belts.webp",
+    "width": 1774,
+    "height": 887,
+    "size": 450350,
+    "prompt": "Texture for realistic telescope observation of a gas giant. Entire rectangular image is filled with the surface texture, no disc, no curvature, no sky. Equirectangular 2:1 flattened planetary map of cloud belts of Jupiter, detailed high fidelity scientific visualisation in natural ivory, pale ochre, rust, peach and grey blue with Great Red Spot right of centre just below equator. Swirling eddies, thin filaments, rich detail, horizontal belts, subtle and intricate like high resolution imaging from a spacecraft. Flat even exposure. No shadows or highlights no captions no text no grids no borders."
+  },
+  "strait": {
+    "source": "assets/generated/strait.png",
+    "derivative": "public/strait.webp",
+    "width": 1942,
+    "height": 809,
+    "size": 226068,
+    "prompt": "Ultra-wide 2.4:1 aspect ratio photorealistic marine photograph shot from a ship looking toward a distant cold open sea, perfectly straight level EMPTY horizon line exactly 58 percent down frame. Detailed layers of long low icy slate-teal waves in the foreground with light flecks, rolling wavelets receding to fine ripples and a knife-edge horizon. Cool atmospheric pale silver haze on the horizon, and high above, a beautiful moody, gently illuminated bank of wind-swept cool grey clouds with a subtle blush of rose light from the far left. White sunlit narrow bands on distant water. Clear enough to identify a distant vessel if composited later. Documentary grade, clean sharp natural daylight, without sun disc, without ships, without land, without objects, no mirage distortion, no annotations, no words. Keep centre and horizon very quiet for a live ship model."
+  }
+}

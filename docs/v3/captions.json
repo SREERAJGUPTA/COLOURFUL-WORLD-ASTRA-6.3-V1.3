@@ -1,0 +1,93 @@
+{
+  "B1": [
+    "Incidence dial",
+    "°",
+    "Flip the glass halfway through. The incoming and outgoing rays cross to the other side of the original beam. The deviation changes sign.",
+    "features/B1-next-face",
+    "The beam at 66° enters face CA at 54°."
+  ],
+  "B2": [
+    "Incidence dial",
+    "°",
+    "Watch the spectrum slide across the detector as the incidence changes. The violet end stays farther from the incident direction than the red end.",
+    "features/B2-close",
+    "Inspect the bevel and the beam emerging from the glass."
+  ],
+  "B3": [
+    "Second rotation",
+    "°",
+    "Bring the second prism into alignment. The angle spread approaches zero and the separated colours meet on the detector.",
+    "features/B3-recovered",
+    "Check the centre of the recovered beam and both edges."
+  ],
+  "B4": [
+    "Sun elevation",
+    "°",
+    "Raising the Sun lowers the bow. Once the crown passes below the horizon, the sea-level observer loses it.",
+    "features/B4-circle",
+    "An aircraft gives a view of the complete cone."
+  ],
+  "B5": [
+    "Impact parameter b / R",
+    "",
+    "Moving the impact point changes both exit direction and transmitted power. Count two reflections before the ray leaves the sphere.",
+    "features/B5-pair",
+    "The stationary rays have different entry points and reflection counts."
+  ],
+  "B6": [
+    "Concentration",
+    "%",
+    "Watch the side detector gain light as the direct beam weakens. Compare the unchanging reference cell above.",
+    "features/B6-place-3",
+    "Carry the scattering experiment into fog around a car."
+  ],
+  "C1": [
+    "Solar time offset",
+    " s",
+    "The first rim appears before geometric contact. Compare the illuminated sky with the true centre marker below the horizon.",
+    "features/C1-style-2",
+    "The enlarged atmospheric section and the observer share one clock."
+  ],
+  "C2": [
+    "Solar time offset",
+    " s",
+    "Follow the upper rim as the geometric centre sets. Its last visible sliver persists after geometric contact.",
+    "features/C2-style-2",
+    "Compare the curved light path with the setting disc."
+  ],
+  "C3": [
+    "Surface temperature contrast",
+    " °C",
+    "Follow a cool, dry patch of road as the ray turns upward in hotter air. The distant sky becomes visible along that line of sight.",
+    "features/C3-style-2",
+    "The selected angle connects the heated road to the ray section."
+  ],
+  "C4": [
+    "Inversion contrast",
+    " °C",
+    "Follow the same point on the ship. The inversion opens three paths to one container and the middle image turns upside down.",
+    "features/C4-lens",
+    "Inspect the real and refracted hulls with a comparison wipe."
+  ],
+  "C5": [
+    "Turbulence",
+    "%",
+    "The source stays fixed. Increasing air turbulence raises the fluctuations in received brightness.",
+    "features/C5-airless",
+    "Switch off the atmosphere and the light curve flattens."
+  ],
+  "C6": [
+    "Apparent diameter",
+    "″",
+    "Start with equal point sources, then grow one into a disc. Compare the traces under the same moving air.",
+    "features/C6-scope",
+    "The telescope preserves the same field as the target grows."
+  ],
+  "C7": [
+    "Solar elevation",
+    "°",
+    "Scrub through daylight and dusk. Follow the change in the sea, the sky and both spectral strips as the path through air lengthens.",
+    "features/C7-style-2",
+    "Compare the direct beam and light scattered toward the observer."
+  ]
+}

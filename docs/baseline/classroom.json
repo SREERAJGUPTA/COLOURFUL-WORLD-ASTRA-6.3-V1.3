@@ -1,0 +1,191 @@
+{
+  "entry": "./assets/index-EScEDYJ7.js",
+  "errors": [],
+  "cases": {
+    "B1": [
+      "Exit angle 70.7°",
+      "Exit angle 79.8°"
+    ],
+    "B2": [
+      "Angular spread 3.83°",
+      "550 nm only · no spread"
+    ],
+    "B3": [
+      "Near white · spread 0.00°",
+      "Incomplete · spread 0.00°"
+    ],
+    "B4": [
+      "Crown 32.3° above horizon",
+      "Crown 12.3° above horizon"
+    ],
+    "B5": [
+      "5.09% of incident power",
+      "1.76% of incident power"
+    ],
+    "B6": [
+      "Side signal 0.22%",
+      "Side signal 23.81%"
+    ],
+    "C1": [
+      "Hidden · upper rim -17.0′",
+      "Visible · upper rim +17.0′"
+    ],
+    "C2": [
+      "Hidden · upper rim -17.0′",
+      "Visible · upper rim +17.0′"
+    ],
+    "C3": [
+      "Road at 302 m",
+      "Turns above the road"
+    ],
+    "C4": [
+      "12 m mark at 0.12 mrad",
+      "12 m mark at 0.62 mrad"
+    ],
+    "C5": [
+      "Star fluctuation 7.27%",
+      "Star fluctuation 0.00%"
+    ],
+    "C6": [
+      "Planet fluctuation 7.27%",
+      "Planet fluctuation 1.00%"
+    ],
+    "C7": [
+      "Blue 69.62% · red 92.02%",
+      "Blue 0.02% · red 13.57%"
+    ]
+  },
+  "compact": [
+    {
+      "id": "B1",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "B2",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "B3",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "B4",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "B5",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "B6",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "C1",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "C2",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "C3",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "C4",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "C5",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "C6",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "C7",
+      "width": 320,
+      "overflow": 0
+    },
+    {
+      "id": "B1",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "B2",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "B3",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "B4",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "B5",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "B6",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "C1",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "C2",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "C3",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "C4",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "C5",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "C6",
+      "width": 844,
+      "overflow": 0
+    },
+    {
+      "id": "C7",
+      "width": 844,
+      "overflow": 0
+    }
+  ],
+  "red": 640
+}

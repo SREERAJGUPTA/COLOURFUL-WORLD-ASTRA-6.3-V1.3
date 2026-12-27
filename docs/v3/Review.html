@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumina Atelier · visual review</title>
+<style>
+*{box-sizing:border-box}body{background:#fcf8f4;color:#30242c;font:1rem/1.55 system-ui;margin:auto;padding:3vw;max-width:1600px}h1,h2{font:500 clamp(28px,4vw,62px)/1.05 Georgia;letter-spacing:-.04em;margin:8px 0}
+h2{font-size:clamp(23px,3vw,43px)}p{margin:8px 0 16px;color:#5c4955}
+small,b{color:#8b3455;letter-spacing:.15em;text-transform:uppercase;font-size:12px}
+nav{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}
+button,a{background:#fffefc;color:#783957;display:inline-flex;align-items:center;font:600 14px system-ui;border-radius:26px;border:1px solid #e5d6d8;padding:0 17px;min-height:44px;text-decoration:none;cursor:pointer}
+button:hover,a:hover{background:#fbe8ec}button[aria-pressed=true]{background:#773652;color:white}
+div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}figure{margin:0;min-width:0}
+figure img,video{display:block;border-radius:17px;width:100%;box-shadow:0 4px 20px #36142013}
+figcaption{padding:0 4px 9px;color:#75405b;font-size:.89rem}figure a{border:0;padding:0}figure a img{object-fit:contain;max-height:73vh}
+section{margin:22px 0 0;padding-top:20px;border-top:1px solid #e6d9d8}
+#clip{margin:0 auto;max-width:1160px}#pair.detail{display:block;max-width:1160px;margin-inline:auto}#pair.detail img{max-height:unset}#observation{font-family:Georgia,serif;font-size:clamp(18px,2vw,24px);max-width:52em;color:#4a273b} button:focus-visible,a:focus-visible{outline:3px solid #1b766c;outline-offset:1px}
+#pair.phone{max-width:900px;margin-inline:auto}
+@media(max-width:730px){div{grid-template-columns:1fr}button{padding-inline:14px}}
+</style>
+<small>Optics · Wings B &amp; C</small><h1>Lumina Atelier <em>3.0</em></h1>
+<p>Compare the archived local build with the rebuild. Select a still to inspect the original capture.</p>
+<nav id="routes" aria-label="Experiment"><button data-k="0">B1</button><button data-k="1">B2</button><button data-k="2">B3</button><button data-k="3">B4</button><button data-k="4">B5</button><button data-k="5">B6</button><button data-k="6">C1</button><button data-k="7">C2</button><button data-k="8">C3</button><button data-k="9">C4</button><button data-k="10">C5</button><button data-k="11">C6</button><button data-k="12">C7</button></nav>
+<section><h2></h2><p id="ask"></p>
+<nav id="modes" aria-label="Review mode"><button data-m="0">Experience</button><button data-m="1">Trace</button><button data-m="2">Compare</button><button data-m="3">Phone</button><button data-m="4">Interaction</button><button data-m="5">In detail</button><a id="live">Open local experiment ↗</a></nav>
+<div id="pair"></div>
+<figure id="clip"><figcaption></figcaption><video controls playsinline muted preload="metadata"></video>
+<p id="observation"></p><p>Each frame comes from the running app after a control input. The control and readouts are recaptioned below the stage. The five-second playback uses a 24 fps encoding clock. See the separate performance report for real-time results.</p></figure>
+</section>
+<script>
+const records=[{"id":"B1","title":"Prism refraction","ask":"Will a ray entering straight still turn on exit?","change":"Incidence dial · 40° → 58°","observation":"Flip the glass halfway through. The incoming and outgoing rays cross to the other side of the original beam. The deviation changes sign.","detail":"features/B1-next-face.jpg","caption":"The beam at 66° enters face CA at 54°."},{"id":"B2","title":"Dispersion of white light","ask":"Where does the colour come from?","change":"Incidence dial · 41° → 59°","observation":"Watch the spectrum slide across the detector as the incidence changes. The violet end stays farther from the incident direction than the red end.","detail":"features/B2-close.jpg","caption":"Inspect the bevel and the beam emerging from the glass."},{"id":"B3","title":"Recombination","ask":"Will parallel colours make this spot white?","change":"Second rotation · 18° → 0°","observation":"Bring the second prism into alignment. The angle spread approaches zero and the separated colours meet on the detector.","detail":"features/B3-recovered.jpg","caption":"Check the centre of the recovered beam and both edges."},{"id":"B4","title":"Primary rainbow","ask":"Which raindrop sends red to your eye?","change":"Sun elevation · 0° → 52°","observation":"Raising the Sun lowers the bow. Once the crown passes below the horizon, the sea-level observer loses it.","detail":"features/B4-circle.jpg","caption":"An aircraft gives a view of the complete cone."},{"id":"B5","title":"Double rainbow","ask":"Why are the outer colours reversed?","change":"Impact parameter b / R · 0.84 → 0.98","observation":"Moving the impact point changes both exit direction and transmitted power. Count two reflections before the ray leaves the sphere.","detail":"features/B5-pair.jpg","caption":"The stationary rays have different entry points and reflection counts."},{"id":"B6","title":"Tyndall effect","ask":"Why can you see a beam from the side?","change":"Concentration · 0% → 100%","observation":"Watch the side detector gain light as the direct beam weakens. Compare the unchanging reference cell above.","detail":"features/B6-place-3.jpg","caption":"Carry the scattering experiment into fog around a car."},{"id":"C1","title":"Advance sunrise","ask":"Which observer sees the first rim sooner?","change":"Solar time offset · -450 s → 350 s","observation":"The first rim appears before geometric contact. Compare the illuminated sky with the true centre marker below the horizon.","detail":"features/C1-style-2.jpg","caption":"The enlarged atmospheric section and the observer share one clock."},{"id":"C2","title":"Delayed sunset","ask":"Can the Sun still be visible after it sets?","change":"Solar time offset · -350 s → 450 s","observation":"Follow the upper rim as the geometric centre sets. Its last visible sliver persists after geometric contact.","detail":"features/C2-style-2.jpg","caption":"Compare the curved light path with the setting disc."},{"id":"C3","title":"Inferior mirage","ask":"Where did this patch of sky come from?","change":"Surface temperature contrast · 0 °C → 54 °C","observation":"Follow a cool, dry patch of road as the ray turns upward in hotter air. The distant sky becomes visible along that line of sight.","detail":"features/C3-style-2.jpg","caption":"The selected angle connects the heated road to the ray section."},{"id":"C4","title":"Looming & superior mirages","ask":"Must a raised ship turn upside down?","change":"Inversion contrast · 0 °C → 16 °C","observation":"Follow the same point on the ship. The inversion opens three paths to one container and the middle image turns upside down.","detail":"features/C4-lens.jpg","caption":"Inspect the real and refracted hulls with a comparison wipe."},{"id":"C5","title":"Stellar twinkling","ask":"Why does a star brighten and fade?","change":"Turbulence · 0% → 100%","observation":"The source stays fixed. Increasing air turbulence raises the fluctuations in received brightness.","detail":"features/C5-airless.jpg","caption":"Switch off the atmosphere and the light curve flattens."},{"id":"C6","title":"Stars versus planets","ask":"Why does a planet look steadier?","change":"Apparent diameter · 0″ → 60″","observation":"Start with equal point sources, then grow one into a disc. Compare the traces under the same moving air.","detail":"features/C6-scope.jpg","caption":"The telescope preserves the same field as the target grows."},{"id":"C7","title":"Atmospheric scattering","ask":"Why is the sky blue and the low Sun red?","change":"Solar elevation · 60° → -8°","observation":"Scrub through daylight and dusk. Follow the change in the sea, the sky and both spectral strips as the path through air lengthens.","detail":"features/C7-style-2.jpg","caption":"Compare the direct beam and light scattered toward the observer."}],d=document,one=q=>d.querySelector(q),pair=one('#pair'),film=one('video')
+let a=Math.max(0,records.findIndex(r=>r.id===location.hash.slice(1))),m=0
+const embedded=null,urls=new Map()
+function source(path){
+ if(!embedded)return path
+ if(!urls.has(path)){
+  const bytes=Uint8Array.from(atob(embedded[path]),x=>x.charCodeAt(0))
+  urls.set(path,URL.createObjectURL(new Blob([bytes],{type:path.endsWith('webm')?'video/webm':'image/jpeg'})))
+ }
+ return urls.get(path)
+}
+function photo(path,title){
+ const src=source(path)
+ return '<figure><figcaption>'+title+'</figcaption><a href="'+src+'" target="_blank" rel="noopener"><img src="'+src+'" alt="'+records[a].id+' · '+title+'"></a></figure>'
+}
+function draw(){
+ const s=records[a];one('h2').textContent=s.id+' · '+s.title;one('#ask').textContent=s.ask;one('#live').href='http://127.0.0.1:4173/#'+s.id
+ for(const b of d.querySelectorAll('[data-k]'))b.setAttribute('aria-pressed',String(+b.dataset.k===a))
+ for(const b of d.querySelectorAll('[data-m]'))b.setAttribute('aria-pressed',String(+b.dataset.m===m))
+ film.pause();one('#clip').hidden=m!==4;pair.style.display=m===4?'none':m===5?'block':'grid';pair.className=m===3?'phone':m===5?'detail':''
+ if(m===5){pair.innerHTML=photo(s.detail,s.caption);return}
+ if(m===4){film.src=source(s.id+'.webm');film.setAttribute('aria-label',s.title+' · '+s.change);one('#clip figcaption').textContent=s.change;one('#observation').textContent=s.observation;return}
+ const path=s.id+['','-trace','-compare','-390'][m]+'.jpg'
+ pair.innerHTML=['before/screens/','../screens/'].map((src,i)=>photo(src+path,i?'After · V3':'Before · V2')).join('')
+}
+d.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.k)a=+b.dataset.k;else m=+b.dataset.m;draw()});draw()
+</script></html>

@@ -1,0 +1,99 @@
+{
+  "clips": {
+    "B1": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 246.24,
+      "high": 247.35
+    },
+    "B2": {
+      "seen": 144,
+      "count": 144,
+      "changes": 142,
+      "low": 67.77,
+      "high": 68.31
+    },
+    "B3": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 76.57,
+      "high": 78.12
+    },
+    "B4": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 54.61,
+      "high": 55.76
+    },
+    "B5": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 56.19,
+      "high": 58.45
+    },
+    "B6": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 50.18,
+      "high": 54.59
+    },
+    "C1": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 142.99,
+      "high": 161.45
+    },
+    "C2": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 82.1,
+      "high": 92.26
+    },
+    "C3": {
+      "seen": 144,
+      "count": 144,
+      "changes": 139,
+      "low": 131.68,
+      "high": 132.36
+    },
+    "C4": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 123.88,
+      "high": 134.03
+    },
+    "C5": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 52.83,
+      "high": 53.21
+    },
+    "C6": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 53.1,
+      "high": 53.54
+    },
+    "C7": {
+      "seen": 144,
+      "count": 144,
+      "changes": 143,
+      "low": 10.94,
+      "high": 182.07
+    }
+  },
+  "errors": [],
+  "comparisonPairs": 52,
+  "details": 13,
+  "portable": 78
+}

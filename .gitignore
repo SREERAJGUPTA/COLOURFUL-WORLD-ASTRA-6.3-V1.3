@@ -1,0 +1,8 @@
+node_modules/
+tmp/
+assets/source/
+assets/generated/
+*.pdf
+dist/
+*.zip
+assets/sound/

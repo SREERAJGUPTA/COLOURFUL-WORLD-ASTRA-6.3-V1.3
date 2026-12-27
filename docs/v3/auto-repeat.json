@@ -1,0 +1,161 @@
+{
+  "cpu": "Intel(R) Core(TM) i5-8300H CPU @ 2.30GHz",
+  "logical": 8,
+  "system": "Windows 11 Home Single Language",
+  "browser": "159.0.8154.113",
+  "viewport": [
+    1366,
+    768
+  ],
+  "mode": "Headless Chrome. Display::DrawAndSwap submission starts from viz tracing and simultaneous requestAnimationFrame timing. Includes any idle periods. No physical display measurement.",
+  "runs": [
+    {
+      "name": "B1",
+      "trial": 1,
+      "callbackFPS": 59.65,
+      "updatedFrames": 597,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17.1,
+      "stalls50": 1,
+      "submissions": {
+        "roll120": {
+          "min": 58.79,
+          "p5": 59.06,
+          "atLeast58Pct": 100
+        },
+        "seconds": 10,
+        "draws": 598,
+        "drawFPS": 59.8,
+        "medianMs": 16.65,
+        "p95Ms": 16.86,
+        "p99Ms": 17.17,
+        "stalls50": 1
+      }
+    },
+    {
+      "name": "B2",
+      "trial": 1,
+      "callbackFPS": 59.15,
+      "updatedFrames": 592,
+      "median": 16.6,
+      "p95": 16.8,
+      "p99": 17,
+      "stalls50": 1,
+      "submissions": {
+        "roll120": {
+          "min": 55.19,
+          "p5": 55.86,
+          "atLeast58Pct": 77.1
+        },
+        "seconds": 10,
+        "draws": 591,
+        "drawFPS": 59.1,
+        "medianMs": 16.66,
+        "p95Ms": 16.97,
+        "p99Ms": 17.31,
+        "stalls50": 2
+      }
+    },
+    {
+      "name": "B3",
+      "trial": 1,
+      "callbackFPS": 59.75,
+      "updatedFrames": 598,
+      "median": 16.7,
+      "p95": 16.9,
+      "p99": 17,
+      "stalls50": 0,
+      "submissions": {
+        "roll120": {
+          "min": 57.93,
+          "p5": 58.14,
+          "atLeast58Pct": 99.8
+        },
+        "seconds": 10,
+        "draws": 597,
+        "drawFPS": 59.7,
+        "medianMs": 16.66,
+        "p95Ms": 16.86,
+        "p99Ms": 17.06,
+        "stalls50": 2
+      }
+    },
+    {
+      "name": "B4",
+      "trial": 1,
+      "callbackFPS": 59.85,
+      "updatedFrames": 599,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "stalls50": 0,
+      "submissions": {
+        "roll120": {
+          "min": 58.86,
+          "p5": 59.07,
+          "atLeast58Pct": 100
+        },
+        "seconds": 10,
+        "draws": 598,
+        "drawFPS": 59.8,
+        "medianMs": 16.65,
+        "p95Ms": 16.78,
+        "p99Ms": 17.05,
+        "stalls50": 1
+      }
+    },
+    {
+      "name": "B6",
+      "trial": 1,
+      "callbackFPS": 59.65,
+      "updatedFrames": 597,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "stalls50": 0,
+      "submissions": {
+        "roll120": {
+          "min": 58.11,
+          "p5": 58.11,
+          "atLeast58Pct": 100
+        },
+        "seconds": 10,
+        "draws": 596,
+        "drawFPS": 59.6,
+        "medianMs": 16.65,
+        "p95Ms": 16.82,
+        "p99Ms": 16.99,
+        "stalls50": 2
+      }
+    },
+    {
+      "name": "C4",
+      "trial": 1,
+      "callbackFPS": 59.65,
+      "updatedFrames": 597,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "stalls50": 1,
+      "submissions": {
+        "roll120": {
+          "min": 58.04,
+          "p5": 58.11,
+          "atLeast58Pct": 100
+        },
+        "seconds": 10,
+        "draws": 596,
+        "drawFPS": 59.6,
+        "medianMs": 16.65,
+        "p95Ms": 16.81,
+        "p99Ms": 17.1,
+        "stalls50": 1
+      }
+    }
+  ],
+  "entry": "assets/index-D_Pw2beQ.js",
+  "refresh": "Headless, nominal 60 Hz cadence. Physical display refresh unknown.",
+  "quality": "Automatic quality. Full-resolution overlay. B4 shows the coast.",
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00003E9B) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

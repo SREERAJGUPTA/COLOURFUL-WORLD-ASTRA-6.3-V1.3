@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#FBF9F5" />
+    <link rel="icon" href="data:," />
+    <title>Lumina Atelier · The physics of colour</title>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#B2"
+        ><svg width="39" height="39" viewBox="-20 -20 40 40" aria-hidden="true">
+          <g id="flower"></g>
+          <circle r="3" fill="#a67449" /></svg
+        >Lumina Atelier</a
+      >
+      <button id="choose" aria-label="Choose experiment"></button>
+      <div class="tools">
+        <button data-act="notes" title="Notebook" aria-label="Notebook"></button
+        ><button
+          data-act="settings"
+          title="Classroom settings"
+          aria-label="Classroom settings"
+        ></button
+        ><button
+          data-act="full"
+          title="Fullscreen"
+          aria-label="Fullscreen"
+        ></button>
+      </div>
+    </header>
+    <main>
+      <div id="bar">
+        <nav id="views" aria-label="View"></nav>
+        <div class="tools" id="transport"></div>
+      </div>
+      <section id="stage" aria-label="Experiment">
+        <div id="heading">
+          <small></small>
+          <h1></h1>
+        </div>
+        <div id="area">
+          <canvas
+            tabindex="0"
+            aria-label="Experiment stage. Arrow keys change the main control"
+          ></canvas>
+          <div aria-hidden="true" id="rain" hidden></div>
+          <button id="handle" hidden></button>
+        </div>
+        <div id="dial" hidden>
+          <span>Prism orientation</span
+          ><button data-position="1">△ Apex up</button
+          ><button data-position="2">▽ Inverted</button><output></output
+          ><button data-act="macro">Close-up</button>
+        </div>
+        <span id="fallback" hidden>Illustrated mode</span
+        ><button id="overlay" hidden>Ray overlay</button
+        ><button id="retry" hidden>Retry visuals</button
+        ><button id="skip" hidden>Skip intro</button>
+      </section>
+      <div id="feedback">
+        <div><strong id="result"></strong><span id="detail"></span></div>
+        <div id="actions"></div>
+      </div>
+      <section id="controls" aria-label="Experiment controls"></section>
+      <div class="bottom">
+        <button data-act="guide">Guided question</button
+        ><button data-act="more">More controls</button
+        ><button data-act="link"></button>
+      </div>
+    </main>
+    <dialog aria-labelledby="sheet-title">
+      <div class="dhead">
+        <h2 id="sheet-title"></h2>
+        <button data-act="close" aria-label="Close"></button>
+      </div>
+      <article></article>
+    </dialog>
+    <div id="announce" class="sr" aria-live="polite"></div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

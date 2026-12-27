@@ -1,0 +1,74 @@
+{
+  "cpu": "Intel(R) Core(TM) i5-8300H CPU @ 2.30GHz",
+  "logical": 8,
+  "system": "Windows 11 Home Single Language",
+  "browser": "159.0.8154.113",
+  "viewport": [
+    1366,
+    768
+  ],
+  "mode": "Headless Chrome. Display::DrawAndSwap submission starts from viz tracing and simultaneous requestAnimationFrame timing. Includes any idle periods. No physical display measurement.",
+  "runs": [
+    {
+      "name": "B2",
+      "trial": 1,
+      "callbackFPS": 58.75,
+      "updatedFrames": 1763,
+      "median": 16.7,
+      "p95": 16.9,
+      "p99": 33.3,
+      "stalls50": 1,
+      "submissions": {
+        "seconds": 30,
+        "draws": 1758,
+        "drawFPS": 58.6,
+        "medianMs": 16.66,
+        "p95Ms": 18.72,
+        "p99Ms": 26.41,
+        "stalls50": 1
+      }
+    },
+    {
+      "name": "B2",
+      "trial": 2,
+      "callbackFPS": 59.82,
+      "updatedFrames": 1795,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 17,
+      "stalls50": 1,
+      "submissions": {
+        "seconds": 30,
+        "draws": 1794,
+        "drawFPS": 59.8,
+        "medianMs": 16.65,
+        "p95Ms": 17.29,
+        "p99Ms": 17.96,
+        "stalls50": 3
+      }
+    },
+    {
+      "name": "B2",
+      "trial": 3,
+      "callbackFPS": 59.99,
+      "updatedFrames": 1800,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "stalls50": 0,
+      "submissions": {
+        "seconds": 30,
+        "draws": 1799,
+        "drawFPS": 59.97,
+        "medianMs": 16.68,
+        "p95Ms": 17.8,
+        "p99Ms": 19.25,
+        "stalls50": 2
+      }
+    }
+  ],
+  "entry": "assets/index-EScEDYJ7.js",
+  "refresh": "Headless, nominal 60 Hz cadence. Physical display refresh unknown.",
+  "quality": "Adaptive 940px moving WebGL, full-resolution overlay. Repeated 620ms zooms at intervals of at least 625ms.",
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00003E9B) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

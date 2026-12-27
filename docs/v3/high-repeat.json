@@ -1,0 +1,65 @@
+{
+  "cpu": "Intel(R) Core(TM) i5-8300H CPU @ 2.30GHz",
+  "logical": 8,
+  "system": "Windows 11 Home Single Language",
+  "browser": "159.0.8154.113",
+  "viewport": [
+    1366,
+    768
+  ],
+  "mode": "Headless Chrome. Display::DrawAndSwap submission starts from viz tracing and simultaneous requestAnimationFrame timing. Includes any idle periods. No physical display measurement.",
+  "runs": [
+    {
+      "name": "B2",
+      "trial": 1,
+      "callbackFPS": 60.05,
+      "updatedFrames": 1802,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "stalls50": 0,
+      "submissions": {
+        "roll120": {
+          "min": 60.02,
+          "p5": 60.04,
+          "atLeast58Pct": 100
+        },
+        "seconds": 30,
+        "draws": 1801,
+        "drawFPS": 60.03,
+        "medianMs": 16.66,
+        "p95Ms": 16.97,
+        "p99Ms": 17.17,
+        "stalls50": 0
+      }
+    },
+    {
+      "name": "B3",
+      "trial": 1,
+      "callbackFPS": 60.05,
+      "updatedFrames": 1802,
+      "median": 16.6,
+      "p95": 16.8,
+      "p99": 16.9,
+      "stalls50": 0,
+      "submissions": {
+        "roll120": {
+          "min": 59.94,
+          "p5": 60.04,
+          "atLeast58Pct": 100
+        },
+        "seconds": 30,
+        "draws": 1802,
+        "drawFPS": 60.07,
+        "medianMs": 16.65,
+        "p95Ms": 16.92,
+        "p99Ms": 17.19,
+        "stalls50": 0
+      }
+    }
+  ],
+  "entry": "assets/index-D_Pw2beQ.js",
+  "refresh": "Headless, nominal 60 Hz cadence. Physical display refresh unknown.",
+  "quality": "High, D3D11 requested on discrete adapter. Full-resolution overlay. B4 switches into the drop view at intervals of at least 625 ms.",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1050 Ti (0x00001C8C) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

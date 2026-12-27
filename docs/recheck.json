@@ -1,0 +1,46 @@
+{
+  "cpu": "Intel(R) Core(TM) i5-8300H CPU @ 2.30GHz",
+  "logical": 8,
+  "system": "Windows 11 Home Single Language",
+  "browser": "159.0.8154.113",
+  "viewport": [
+    1366,
+    768
+  ],
+  "mode": "headless Chrome, adaptive 940px WebGL while moving, native overlay, callback timing only",
+  "runs": [
+    {
+      "name": "B2",
+      "trial": 1,
+      "callbackFPS": 59.85,
+      "updatedFrames": 599,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "stalls50": 0
+    },
+    {
+      "name": "B4",
+      "trial": 1,
+      "callbackFPS": 59.55,
+      "updatedFrames": 510,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.9,
+      "stalls50": 1
+    },
+    {
+      "name": "C3",
+      "trial": 1,
+      "callbackFPS": 59.85,
+      "updatedFrames": 599,
+      "median": 16.6,
+      "p95": 16.9,
+      "p99": 17,
+      "stalls50": 0
+    }
+  ],
+  "entry": "assets/index-EScEDYJ7.js",
+  "refresh": "Headless, nominal 60 Hz cadence. Physical display refresh unknown.",
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00003E9B) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}
